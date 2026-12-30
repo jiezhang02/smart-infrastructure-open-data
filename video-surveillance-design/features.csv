@@ -1,0 +1,25 @@
+feature,group,documents,share_of_video_surveillance_documents_pct
+Video wall,Control room,343,62.1
+PTZ / dome camera,Cameras,322,58.3
+Perimeter / intrusion,Analytics,304,55.1
+Thermal / infrared,Cameras,280,50.7
+1080p / 2 MP,Resolution,263,47.6
+Video analytics / AI,Analytics,254,46.0
+Licence plate recognition,Analytics,243,44.0
+H.264,Encoding and protocols,241,43.7
+720p,Resolution,209,37.9
+NVR,Storage,208,37.7
+DVR,Storage,208,37.7
+ONVIF,Encoding and protocols,170,30.8
+IP SAN / NAS,Storage,152,27.5
+RAID,Storage,137,24.8
+Face recognition,Analytics,121,21.9
+RTSP,Encoding and protocols,118,21.4
+Behaviour analysis,Analytics,104,18.8
+Fibre transmission,Network,99,17.9
+People counting,Analytics,96,17.4
+Cloud storage,Storage,96,17.4
+H.265,Encoding and protocols,93,16.8
+PoE,Network,76,13.8
+4K / 8 MP,Resolution,70,12.7
+4 MP,Resolution,43,7.8

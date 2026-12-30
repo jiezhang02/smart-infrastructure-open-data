@@ -1,0 +1,42 @@
+group,item,documents,share_of_documents_pct
+codec,H.264,241,43.7
+codec,MPEG-4,120,21.7
+codec,H.265,93,16.8
+codec,MJPEG,93,16.8
+interop,ONVIF,170,30.8
+interop,RTSP,117,21.2
+interop,SIP,103,18.7
+interop,PoE,76,13.8
+interop,PSIA,58,10.5
+resolution,1080p / 2 MP,267,48.4
+resolution,720p / 1 MP,213,38.6
+resolution,D1 / CIF / 4CIF (SD),189,34.2
+resolution,3–5 MP,131,23.7
+resolution,4K / 8 MP,54,9.8
+storage,NVR,208,37.7
+storage,DVR,208,37.7
+storage,IP SAN / SAN,145,26.3
+storage,RAID,136,24.6
+storage,Cloud storage,96,17.4
+storage,NAS,95,17.2
+analytics,Intrusion / perimeter detection,226,40.9
+analytics,Licence plate recognition,197,35.7
+analytics,Motion detection,172,31.2
+analytics,Face recognition,121,21.9
+analytics,People counting / crowd,96,17.4
+analytics,Behaviour analysis,91,16.5
+analytics,Video structuring / metadata,61,11.1
+camera,Infrared / night vision,301,54.5
+camera,PTZ / speed dome,299,54.2
+camera,Dome camera,274,49.6
+camera,Bullet / box camera,183,33.2
+camera,Panoramic / fisheye,153,27.7
+camera,Body-worn / mobile,121,21.9
+camera,Thermal,52,9.4
+retention period stated,30 days,123,22.3
+retention period stated,15 days,27,4.9
+retention period stated,90 days,20,3.6
+retention period stated,7 days,16,2.9
+retention period stated,180 days,6,1.1
+retention period stated,60 days,5,0.9
+retention period stated,365 days,4,0.7
