@@ -35,6 +35,9 @@ into English. Retention figures cover only documents that state a period in a
 recognisable form; one document can state more than one period, so shares add up to
 more than 100%. The agriculture figure in `by-industry.csv` rests on 20 documents.
 
+**Correction, 30 December 2026:** the ONVIF figure now counts only documents whose
+original text names ONVIF (24.5%, previously 30.8%).
+
 ## License
 
 Data: **CC BY 4.0**. If you use it, please attribute *lalogo.ai* with a link to
